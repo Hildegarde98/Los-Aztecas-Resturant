@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#143d2b">
+  <meta name="description" content="Review your Los Aztecas order and enter pickup and contact details.">
+  <title>Order Online | Los Aztecas</title>
+  <style>
+    :root{--green:#143d2b;--cream:#fff9ed;--paper:#f5eddc;--red:#b93d2d;--gold:#e4ad4b;--ink:#24251f;--muted:#716e62;--line:#e8dfcc}
+    *{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.55 Georgia,"Times New Roman",serif}a{color:inherit}.topline{background:var(--green);color:#fff5df;text-align:center;padding:.5rem 1rem;font:600 .73rem system-ui,sans-serif;letter-spacing:.13em;text-transform:uppercase}header{background:var(--cream);border-bottom:1px solid var(--line)}.nav{max-width:1180px;min-height:76px;margin:auto;padding:.65rem 1.5rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}.brand{display:flex;align-items:center;gap:.72rem;text-decoration:none}.mark{width:44px;height:44px;border:2px solid var(--red);border-radius:50%;color:var(--red);display:grid;place-items:center;font-size:1.4rem}.brand-name{display:block;color:var(--green);font-size:1.1rem;font-weight:bold;letter-spacing:.09em;line-height:1.15}.brand-sub{display:block;margin-top:.22rem;color:var(--muted);font:600 .62rem system-ui,sans-serif;letter-spacing:.17em;text-transform:uppercase}.back{font:600 .85rem system-ui,sans-serif;color:var(--green);text-decoration:none}.back:hover{color:var(--red)}
+    main{max-width:1100px;margin:auto;padding:3.5rem 1.5rem 5rem}.intro{text-align:center;margin-bottom:2rem}.kicker{color:var(--red);font:700 .7rem system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase}h1{color:var(--green);font-size:clamp(2.2rem,5vw,3.2rem);margin:.3rem 0}.intro p{margin:.4rem auto;color:var(--muted);max-width:580px}.checkout-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:1.5rem;align-items:start}.panel{background:#fffdf8;border:1px solid var(--line);padding:1.5rem}.panel h2{font-size:1.4rem;color:var(--green);margin:0 0 1rem}.section-title{font-size:1rem;color:var(--green);margin:1.5rem 0 .75rem;padding-top:1rem;border-top:1px solid var(--line)}.section-title:first-of-type{margin-top:0;padding-top:0;border:0}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:.85rem 1rem}.field{display:flex;flex-direction:column;gap:.32rem}.field.full{grid-column:1/-1}.field label{font:600 .8rem system-ui,sans-serif;color:var(--ink)}.field input,.field select,.field textarea{width:100%;min-height:44px;border:1px solid #d6cbb8;border-radius:3px;background:white;padding:.65rem .7rem;color:var(--ink);font:inherit}.field textarea{min-height:76px;resize:vertical}.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--gold);outline-offset:1px}.choice-row{display:flex;flex-wrap:wrap;gap:.75rem 1.3rem}.choice-row label{display:flex;align-items:center;gap:.4rem;font-size:.9rem}.choice-row input{accent-color:var(--red)}.help{font-size:.76rem;color:var(--muted);margin:.35rem 0 0}.summary{position:sticky;top:1rem}.empty{color:var(--muted);padding:.8rem 0}.cart-line{display:flex;justify-content:space-between;gap:1rem;padding:.62rem 0;border-bottom:1px solid #eee6d7}.cart-line small{display:block;color:var(--muted)}.totals{margin-top:.9rem}.total-line{display:flex;justify-content:space-between;padding:.28rem 0;font-size:.9rem}.total-line.grand{margin-top:.5rem;padding-top:.7rem;border-top:1px solid var(--line);font-size:1.12rem;font-weight:bold;color:var(--green)}.discount{color:#477344}.terms{display:flex;gap:.5rem;align-items:flex-start;margin:1rem 0;font-size:.82rem}.terms input{margin-top:.25rem;accent-color:var(--red)}.button{width:100%;border:0;border-radius:3px;background:var(--red);color:white;padding:.9rem 1rem;font:700 .85rem system-ui,sans-serif;letter-spacing:.04em;cursor:pointer}.button:hover{background:#982f22}.secure-note{margin:.75rem 0 0;text-align:center;color:var(--muted);font: .73rem system-ui,sans-serif}.result{display:none;padding:1rem;background:#edf4e9;border:1px solid #bad2ae;color:var(--green);margin-bottom:1rem}.result.show{display:block}.card-fields[hidden]{display:none}footer{background:var(--green);color:#e9e5d6;padding:2rem 1.5rem;text-align:center}footer strong{color:var(--gold);letter-spacing:.1em}footer p{margin:.5rem 0 0;font-size:.86rem}footer .made{margin-top:1rem;color:#fff4dc}
+    @media(max-width:760px){main{padding:2.5rem 1rem 3.5rem}.checkout-grid{grid-template-columns:1fr}.summary{position:static}.form-grid{gap:.75rem}}@media(max-width:480px){.nav{padding:.65rem 1rem}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.panel{padding:1rem}}
+  </style>
+</head>
+<body>
+  <div class="topline">Fresh Mexican cooking, made with love</div>
+  <header><div class="nav"><a class="brand" href="index.html" aria-label="Los Aztecas home"><span class="mark" aria-hidden="true">✳</span><span><span class="brand-name">LOS AZTECAS</span><span class="brand-sub">Mexican Kitchen</span></span></a><a class="back" href="index.html#menu">← Back to menu</a></div></header>
+  <main>
+    <div class="intro"><div class="kicker">Almost time to eat</div><h1>Order online</h1><p>Review your order, choose pickup details, and tell us where to send your confirmation.</p></div>
+    <div id="confirmation" class="result" role="status" aria-live="polite"></div>
+    <form id="checkout-form">
+      <div class="checkout-grid">
+        <section class="panel" aria-labelledby="details-heading">
+          <h2 id="details-heading">Checkout information</h2>
+          <h3 class="section-title">Contact details</h3>
+          <div class="form-grid">
+            <div class="field"><label for="first-name">First name *</label><input id="first-name" name="firstName" autocomplete="given-name" required></div>
+            <div class="field"><label for="last-name">Last name *</label><input id="last-name" name="lastName" autocomplete="family-name" required></div>
+            <div class="field"><label for="email">Email address *</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+            <div class="field"><label for="phone">Mobile phone *</label><input id="phone" name="phone" type="tel" autocomplete="tel" required></div>
+          </div>
+          <h3 class="section-title">Pickup details</h3>
+          <div class="choice-row"><label><input type="radio" name="fulfillment" value="pickup" checked> Pickup</label><label><input type="radio" name="fulfillment" value="delivery"> Delivery</label></div>
+          <div id="address-fields" class="form-grid" style="margin-top:.85rem" hidden>
+            <div class="field full"><label for="address">Street address *</label><input id="address" name="address" autocomplete="street-address"></div>
+            <div class="field"><label for="city">City *</label><input id="city" name="city" autocomplete="address-level2"></div>
+            <div class="field"><label for="zip">ZIP code *</label><input id="zip" name="zip" autocomplete="postal-code" inputmode="numeric"></div>
+          </div>
+          <div class="form-grid" style="margin-top:.85rem">
+            <div class="field"><label for="order-date">Date *</label><input id="order-date" name="date" type="date" required></div>
+            <div class="field"><label for="order-time">Preferred time *</label><select id="order-time" name="time" required><option value="">Choose a time</option><option>11:00 am</option><option>11:30 am</option><option>12:00 pm</option><option>12:30 pm</option><option>1:00 pm</option><option>1:30 pm</option><option>2:00 pm</option><option>2:30 pm</option><option>3:00 pm</option><option>3:30 pm</option><option>4:00 pm</option><option>4:30 pm</option><option>5:00 pm</option><option>5:30 pm</option><option>6:00 pm</option><option>6:30 pm</option><option>7:00 pm</option><option>7:30 pm</option><option>8:00 pm</option><option>8:30 pm</option></select></div>
+          </div>
+          <h3 class="section-title">Payment</h3>
+          <div class="choice-row"><label><input type="radio" name="payment" value="pickup" checked> Pay at pickup</label><label><input type="radio" name="payment" value="card"> Credit or debit card</label></div>
+          <p class="help">Card checkout is a front-end demo; payment details are not transmitted or charged.</p>
+          <div id="card-fields" class="form-grid card-fields" style="margin-top:.85rem" hidden>
+            <div class="field full"><label for="card-name">Name on card</label><input id="card-name" autocomplete="cc-name"></div>
+            <div class="field full"><label for="card-number">Card number</label><input id="card-number" inputmode="numeric" autocomplete="cc-number" placeholder="1234 5678 9012 3456" maxlength="23"></div>
+            <div class="field"><label for="expiry">Expiration</label><input id="expiry" autocomplete="cc-exp" placeholder="MM/YY" maxlength="5"></div>
+            <div class="field"><label for="security-code">Security code</label><input id="security-code" inputmode="numeric" autocomplete="cc-csc" placeholder="CVV" maxlength="4"></div>
+          </div>
+          <h3 class="section-title">Anything else?</h3>
+          <div class="field"><label for="checkout-notes">Order notes (optional)</label><textarea id="checkout-notes" name="notes" placeholder="Allergies, spice level, or pickup instructions…"></textarea></div>
+        </section>
+        <aside class="panel summary" aria-labelledby="summary-heading">
+          <h2 id="summary-heading">Order summary</h2>
+          <div id="cart-items"></div>
+          <div class="totals"><div class="total-line"><span>Subtotal</span><span id="subtotal">$0.00</span></div><div class="total-line discount"><span>Menu savings</span><span id="savings">−$0.00</span></div><div class="total-line"><span>Estimated tax (8.25%)</span><span id="tax">$0.00</span></div><div class="total-line"><span>Delivery</span><span id="delivery-fee">$0.00</span></div><div class="total-line grand"><span>Estimated total</span><span id="total">$0.00</span></div></div>
+          <p class="help">Tax is an estimate. Final amount may vary by location and will be confirmed by the restaurant.</p>
+          <label class="terms"><input type="checkbox" required><span>I confirm my order details and agree to be contacted about this order. *</span></label>
+          <button class="button" type="submit">Place Order</button>
+          <p class="secure-note">Questions? Call (555) 555-0198</p>
+        </aside>
+      </div>
+    </form>
+  </main>
+  <footer><strong>LOS AZTECAS</strong><p>Mexican Kitchen · Fresh food, warm welcome.</p><p class="made">Made with love by @Hildegarde98</p></footer>
+  <script>
+    const menu=[['esquites','Street Corn Esquites',6,8],['guac','Guacamole & Chips',9,9],['queso','Queso Fundido',11,11],['asada','Carne Asada Tacos',15,17],['tinga','Chicken Tinga Tacos',14,14],['enchiladas','Veggie Enchiladas',13,16],['relleno','Chile Relleno',17,17],['churros','Churros & Chocolate',8,8],['horchata','Horchata',4,4]];
+    const params=new URLSearchParams(location.search), money=n=>'$'+n.toFixed(2), itemsBox=document.querySelector('#cart-items');let subtotal=0,savings=0,count=0;
+    for(const [key,name,price,regular] of menu){const qty=Math.max(0,parseInt(params.get(key)||'0',10)||0);if(!qty)continue;count+=qty;subtotal+=qty*price;savings+=qty*(regular-price);const row=document.createElement('div');row.className='cart-line';row.innerHTML=`<span>${name}<small>Qty ${qty} × ${money(price)}</small></span><strong>${money(qty*price)}</strong>`;itemsBox.append(row)}
+    if(!count){itemsBox.innerHTML='<p class="empty">Your cart is empty. <a href="index.html#order">Choose items from the menu</a>.</p>';document.querySelector('.button').disabled=true;document.querySelector('.button').textContent='Add items to continue'}
+    const addons=params.getAll('addon');if(addons.includes('guac')){subtotal+=2;const row=document.createElement('div');row.className='cart-line';row.innerHTML='<span>Guacamole add-on<small>Qty 1 × $2.00</small></span><strong>$2.00</strong>';itemsBox.append(row)}
+    const side=params.get('side');if(side&&side!=='none'){const row=document.createElement('div');row.className='cart-line';row.innerHTML=`<span>Side<small>${side==='rice'?'Mexican rice':'Black beans'}</small></span><strong>Included</strong>`;itemsBox.append(row)}
+    for(const [key,label] of [['extra-salsa','Extra salsa'],['gluten-free','Gluten-free tortillas']])if(addons.includes(key)){const row=document.createElement('div');row.className='cart-line';row.innerHTML=`<span>${label}<small>Order preference</small></span><strong>Included</strong>`;itemsBox.append(row)}
+    const request=params.get('special-requests');if(request){const row=document.createElement('div');row.className='cart-line';const label=document.createElement('span');label.textContent='Special requests';const note=document.createElement('small');note.textContent=request;label.append(note);row.append(label);itemsBox.append(row)}
+    const tax=Math.round(subtotal*.0825*100)/100;document.querySelector('#subtotal').textContent=money(subtotal);document.querySelector('#savings').textContent='−'+money(savings);document.querySelector('#tax').textContent=money(tax);document.querySelector('#total').textContent=money(subtotal+tax);
+    document.querySelector('#order-date').min=new Date().toISOString().slice(0,10);
+    const addressFields=document.querySelector('#address-fields');document.querySelectorAll('[name="fulfillment"]').forEach(r=>r.addEventListener('change',()=>{const delivery=document.querySelector('[name="fulfillment"]:checked').value==='delivery';addressFields.hidden=!delivery;for(const id of ['address','city','zip'])document.getElementById(id).required=delivery;document.querySelector('#delivery-fee').textContent=delivery?'$3.00':'$0.00';const updated=Math.round((subtotal+tax+(delivery?3:0))*100)/100;document.querySelector('#total').textContent=money(updated)}));
+    const cardFields=document.querySelector('#card-fields');document.querySelectorAll('[name="payment"]').forEach(r=>r.addEventListener('change',()=>{const card=document.querySelector('[name="payment"]:checked').value==='card';cardFields.hidden=!card;for(const id of ['card-name','card-number','expiry','security-code'])document.getElementById(id).required=card}));
+    document.querySelector('#checkout-form').addEventListener('submit',e=>{e.preventDefault();if(!e.currentTarget.reportValidity())return;const data=new FormData(e.currentTarget);const name=data.get('firstName');const fulfillment=data.get('fulfillment');const when=data.get('time');const result=document.querySelector('#confirmation');result.innerHTML=`<strong>Thanks, ${name}!</strong> Your ${fulfillment} order request for ${when} has been prepared. This demo does not send the order to a restaurant or process payment.`;result.classList.add('show');result.scrollIntoView({behavior:'smooth',block:'center'})});
+  </script>
+</body>
+</html>
